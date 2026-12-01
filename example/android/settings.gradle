@@ -13,6 +13,8 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
+        // For AppMetrica Gradle plugins
+        maven { url "https://ads.maven.yandex.net/" }
     }
 }
 
