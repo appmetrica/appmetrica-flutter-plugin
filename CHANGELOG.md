@@ -5,6 +5,7 @@
 
 ## `5.0.0`
 
+- Fix Flutter crash message in release builds: use `summary.toDescription()` instead of `summary.toString()`.
 - Add `AppMetrica.clearErrorEnvironment` method.
 - Native SDK versions:
   - Android: 8.6.0

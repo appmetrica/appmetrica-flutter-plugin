@@ -307,10 +307,10 @@ void setUpErrorHandlingWithAppMetrica(AppMetricaConfig config) {
   _crashHandlingActivated = true;
   final void Function(FlutterErrorDetails)? prev = FlutterError.onError;
   FlutterError.onError = (FlutterErrorDetails details) async {
-    AppMetrica._logger.warning("error caught by handler ${details.summary}", details.exception, details.stack);
+    AppMetrica._logger.warning("error caught by handler ${details.summary.toDescription()}", details.exception, details.stack);
     await AppMetrica._platform.reportUnhandledException(convertErrorDetails(
         details.exception.runtimeType.toString(),
-        details.summary.toString(),
+        details.summary.toDescription(),
         details.stack));
     if (prev != null) {
       prev(details);

@@ -12,7 +12,7 @@ class AppMetricaErrorDescription {
   /// Creates [AppMetricaErrorDescription] from [FlutterErrorDetails].
   AppMetricaErrorDescription.fromFlutterErrorDetails(
       FlutterErrorDetails details)
-      : message = details.summary.toString(),
+      : message = details.summary.toDescription(),
         type = details.exception.runtimeType.toString(),
         stackTrace = _wrapStackTrace(details.stack);
 
