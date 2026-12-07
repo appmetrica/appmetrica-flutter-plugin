@@ -574,7 +574,7 @@ static NSString *const kAMAFDeviceIdHashRealKey = @"appmetrica_device_id_hash";
                 if (error != nil) {
                     NSLog(@"Error while parsing identifier %@: %@", key, error.description);
                 } else {
-                    NSString *paramId = [NSString stringWithUTF8String:[idJson bytes]];
+                    NSString *paramId = [[NSString alloc] initWithData:idJson encoding:NSUTF8StringEncoding];
                     parameters[realKey] = [AMAFStartupParamsItemPigeon makeWithId:paramId
                                                                            status:AMAFStartupParamsItemStatusPigeonOK
                                                                      errorDetails:nil];
