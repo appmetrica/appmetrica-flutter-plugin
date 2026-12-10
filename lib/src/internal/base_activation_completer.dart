@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import '../models/appmetrica_config.dart';
 import '../platform/pigeon/appmetrica_api_pigeon.dart';
 import 'activation_config_holder.dart';
@@ -8,7 +10,7 @@ abstract class BaseActivationCompleter {
   BaseActivationCompleter(this.config);
 
   Future<dynamic> complete(dynamic value) {
-    _reportAutoTrackedAppOpen(config.appOpenTrackingEnabled);
+    _reportAutoTrackedAppOpen(config.appOpenTrackingEnabled).ignore();
     AppMetricaActivationConfigHolder.lastActivationConfig = config;
     return Future<dynamic>.value(value);
   }
@@ -26,7 +28,11 @@ abstract class BaseActivationCompleter {
     } else {
       return InitialDeepLinkHolderPigeon()
           .getInitialDeeplink()
-          .then((String? value) { if (value != null) { AppMetricaPigeon().reportAppOpen(value); } });
+          .then((String? value) {
+        if (value != null) {
+          AppMetricaPigeon().reportAppOpen(value).ignore();
+        }
+      });
     }
   }
 }

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import '../platform/pigeon/appmetrica_api_pigeon.dart';
 import 'activation_config_holder.dart';
 import 'base_activation_completer.dart';
@@ -7,7 +9,7 @@ class AppMetricaActivationCompleter extends BaseActivationCompleter {
 
   @override
   Future<dynamic> complete(dynamic value) {
-    _startFirstAutoTrackedSession(config.sessionsAutoTrackingEnabled);
+    _startFirstAutoTrackedSession(config.sessionsAutoTrackingEnabled).ignore();
     return super.complete(value);
   }
 

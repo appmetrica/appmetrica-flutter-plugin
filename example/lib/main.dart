@@ -45,7 +45,7 @@ class _MyAppState extends State<MyApp> {
                       errorDescription:
                           AppMetricaErrorDescription.fromCurrentStackTrace(
                               message: 'Error message', type: 'Error type'),
-                    ).ignore();
+                    );
                   },
                   child: const Text('Report Error'),
                 ),

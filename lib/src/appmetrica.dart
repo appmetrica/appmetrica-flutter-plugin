@@ -102,6 +102,7 @@ class AppMetrica {
   /// Returns an object that implements the Reporter interface for the specified [apiKey].
   ///
   /// Used to send statistics using an API key different from the app's API key.
+  /// Native `touchReporter` runs in the background (fire-and-forget).
   static AppMetricaReporter getReporter(String apiKey) {
     _platform.touchReporter(apiKey).ignore();
     return _reporterStorage.getReporter(apiKey);
