@@ -6,7 +6,7 @@ buildscript {
         google()
         mavenCentral()
         // For AppMetrica Gradle plugins
-        maven { url "https://ads.maven.yandex.net/" }
+        maven { url "https://maven.yandex.net" }
     }
 
     dependencies {
@@ -19,7 +19,7 @@ rootProject.allprojects {
         google()
         mavenCentral()
         // For AppMetrica Gradle plugins
-        maven { url "https://ads.maven.yandex.net/" }
+        maven { url "https://maven.yandex.net" }
     }
 }
 
@@ -53,7 +53,7 @@ android {
 dependencies {
     implementation("io.appmetrica.analytics:analytics:8.6.0")
 
-    testImplementation("io.appmetrica.gradle:android-test-utils:2.0.0-beta+136")
+    testImplementation("io.appmetrica.gradle:android-test-utils:2.0.0-beta+138")
 }
 
 // Required for Robolectric on JDK 17+: https://robolectric.org/getting-started/

@@ -3,7 +3,7 @@ allprojects {
         google()
         mavenCentral()
         // For AppMetrica Gradle plugins
-        maven { url "https://ads.maven.yandex.net/" }
+        maven { url "https://maven.yandex.net" }
     }
 }
 
