@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/appmetrica/appmetrica-sdk-ios",
-            .upToNextMajor(from: "7.0.0")
+            "6.2.1"..<"8.0.0"
         ),
     ],
     targets: [

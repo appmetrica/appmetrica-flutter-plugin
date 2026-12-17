@@ -9,7 +9,7 @@
 - Add `AppMetrica.clearErrorEnvironment` method.
 - Native SDK versions:
   - Android: 8.6.0
-  - iOS: 7.0
+  - iOS: >= 6.2.1, < 8.0
 
 ## `4.1.0`
 

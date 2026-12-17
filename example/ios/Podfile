@@ -31,6 +31,12 @@ target 'Runner' do
   use_frameworks!
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  if ENV['APPMETRICA_IOS_NATIVE_PIN'] == 'true'
+    pod 'AppMetricaAnalytics', '6.2.1'
+    pod 'AppMetricaLibraryAdapter', '6.2.1'
+  end
+
   target 'RunnerTests' do
     inherit! :search_paths
   end

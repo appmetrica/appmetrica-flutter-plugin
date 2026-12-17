@@ -1,97 +1,102 @@
 PODS:
   - appmetrica_plugin (5.0.0):
-    - AppMetricaAnalytics (~> 7.0)
-    - AppMetricaLibraryAdapter (~> 7.0)
+    - AppMetricaAnalytics (< 8.0, >= 6.2.1)
+    - AppMetricaLibraryAdapter (< 8.0, >= 6.2.1)
     - Flutter
-  - AppMetricaAdSupport (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCoreExtension (= 7.0.0)
-  - AppMetricaAnalytics (7.0.0):
-    - AppMetricaAdSupport (= 7.0.0)
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCrashes (= 7.0.0)
-    - AppMetricaScreenshot (= 7.0.0)
-    - AppMetricaWebKit (= 7.0.0)
-  - AppMetricaCore (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaEncodingUtils (= 7.0.0)
-    - AppMetricaFMDB (= 7.0.0)
-    - AppMetricaHostState (= 7.0.0)
-    - AppMetricaIdentifiers (= 7.0.0)
-    - AppMetricaKeychain (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaNetwork (= 7.0.0)
-    - AppMetricaPlatform (= 7.0.0)
-    - AppMetricaProtobuf (= 7.0.0)
-    - AppMetricaProtobufUtils (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
-    - AppMetricaSynchronization (= 7.0.0)
-  - AppMetricaCoreExtension (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
-  - AppMetricaCoreUtils (7.0.0):
-    - AppMetricaLog (= 7.0.0)
-  - AppMetricaCrashes (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCoreExtension (= 7.0.0)
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaEncodingUtils (= 7.0.0)
-    - AppMetricaHostState (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaPlatform (= 7.0.0)
-    - AppMetricaProtobuf (= 7.0.0)
-    - AppMetricaProtobufUtils (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
+  - AppMetricaAdSupport (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreExtension (= 6.2.1)
+  - AppMetricaAnalytics (6.2.1):
+    - AppMetricaAdSupport (= 6.2.1)
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCrashes (= 6.2.1)
+    - AppMetricaIDSync (= 6.2.1)
+    - AppMetricaScreenshot (= 6.2.1)
+    - AppMetricaWebKit (= 6.2.1)
+  - AppMetricaCore (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaEncodingUtils (= 6.2.1)
+    - AppMetricaFMDB (= 6.2.1)
+    - AppMetricaHostState (= 6.2.1)
+    - AppMetricaIdentifiers (= 6.2.1)
+    - AppMetricaKeychain (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaNetwork (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+    - AppMetricaProtobuf (= 6.2.1)
+    - AppMetricaProtobufUtils (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+  - AppMetricaCoreExtension (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+  - AppMetricaCoreUtils (6.2.1):
+    - AppMetricaLog (= 6.2.1)
+  - AppMetricaCrashes (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreExtension (= 6.2.1)
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaEncodingUtils (= 6.2.1)
+    - AppMetricaHostState (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+    - AppMetricaProtobufUtils (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
     - KSCrash/Recording (< 2.6.0, >= 2.5.1)
-  - AppMetricaEncodingUtils (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaPlatform (= 7.0.0)
-  - AppMetricaFMDB (7.0.0)
-  - AppMetricaHostState (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-  - AppMetricaIdentifiers (7.0.0):
-    - AppMetricaKeychain (= 7.0.0)
-    - AppMetricaLogSwift (= 7.0.0)
-    - AppMetricaPlatform (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
-    - AppMetricaSynchronization (= 7.0.0)
-  - AppMetricaKeychain (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
-  - AppMetricaLibraryAdapter (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCoreExtension (= 7.0.0)
-  - AppMetricaLog (7.0.0)
-  - AppMetricaLogSwift (7.0.0):
-    - AppMetricaLog (= 7.0.0)
-  - AppMetricaNetwork (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaPlatform (= 7.0.0)
-  - AppMetricaPlatform (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-  - AppMetricaProtobuf (7.0.0)
-  - AppMetricaProtobufUtils (7.0.0):
-    - AppMetricaProtobuf (= 7.0.0)
-  - AppMetricaScreenshot (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCoreExtension (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-    - AppMetricaStorageUtils (= 7.0.0)
-  - AppMetricaStorageUtils (7.0.0):
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
-  - AppMetricaSynchronization (7.0.0):
-    - AppMetricaLogSwift (= 7.0.0)
-  - AppMetricaWebKit (7.0.0):
-    - AppMetricaCore (= 7.0.0)
-    - AppMetricaCoreExtension (= 7.0.0)
-    - AppMetricaCoreUtils (= 7.0.0)
-    - AppMetricaLog (= 7.0.0)
+  - AppMetricaEncodingUtils (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+  - AppMetricaFMDB (6.2.1)
+  - AppMetricaHostState (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+  - AppMetricaIdentifiers (6.2.1):
+    - AppMetricaKeychain (= 6.2.1)
+    - AppMetricaLogSwift (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+    - AppMetricaSynchronization (= 6.2.1)
+  - AppMetricaIDSync (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreExtension (= 6.2.1)
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaNetwork (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+  - AppMetricaKeychain (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+  - AppMetricaLibraryAdapter (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreExtension (= 6.2.1)
+  - AppMetricaLog (6.2.1)
+  - AppMetricaLogSwift (6.2.1):
+    - AppMetricaLog (= 6.2.1)
+  - AppMetricaNetwork (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+    - AppMetricaPlatform (= 6.2.1)
+  - AppMetricaPlatform (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+  - AppMetricaProtobuf (6.2.1)
+  - AppMetricaProtobufUtils (6.2.1):
+    - AppMetricaProtobuf (= 6.2.1)
+  - AppMetricaScreenshot (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreExtension (= 6.2.1)
+    - AppMetricaStorageUtils (= 6.2.1)
+  - AppMetricaStorageUtils (6.2.1):
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
+  - AppMetricaSynchronization (6.2.1):
+    - AppMetricaLogSwift (= 6.2.1)
+  - AppMetricaWebKit (6.2.1):
+    - AppMetricaCore (= 6.2.1)
+    - AppMetricaCoreUtils (= 6.2.1)
+    - AppMetricaLog (= 6.2.1)
   - Flutter (1.0.0)
   - KSCrash/Core (2.5.1)
   - KSCrash/Recording (2.5.1):
@@ -101,6 +106,8 @@ PODS:
 
 DEPENDENCIES:
   - appmetrica_plugin (from `.symlinks/plugins/appmetrica_plugin/ios`)
+  - AppMetricaAnalytics (= 6.2.1)
+  - AppMetricaLibraryAdapter (= 6.2.1)
   - Flutter (from `Flutter`)
 
 SPEC REPOS:
@@ -115,6 +122,7 @@ SPEC REPOS:
     - AppMetricaFMDB
     - AppMetricaHostState
     - AppMetricaIdentifiers
+    - AppMetricaIDSync
     - AppMetricaKeychain
     - AppMetricaLibraryAdapter
     - AppMetricaLog
@@ -136,32 +144,33 @@ EXTERNAL SOURCES:
     :path: Flutter
 
 SPEC CHECKSUMS:
-  appmetrica_plugin: 4bb7d4c5894ccc167a9858558f75c8fe7d5e4cb9
-  AppMetricaAdSupport: 6e3b2164c2f1c8a3965bc2c3d2f7f79bf81f175b
-  AppMetricaAnalytics: b6d76791c38d67994c8e3cb9956e4682ba88e5d4
-  AppMetricaCore: 524d08d9489fc2499787374f6e3ec63e55523d21
-  AppMetricaCoreExtension: c17f06d7eed06302bf92655b9334f3abd4952284
-  AppMetricaCoreUtils: 0b03da99330a5d1d7e8a4e81afe898b7389194c0
-  AppMetricaCrashes: 91143eb2f9646a58cdd2cc668ec8203d8a2786af
-  AppMetricaEncodingUtils: cdc88fc38fa223e70a71c2f41b6afc88108f73a7
-  AppMetricaFMDB: a5601ef8c23cacf6e268856e9ac1af4c702dced2
-  AppMetricaHostState: ce8162c97b5c6bad0bf5afe67cbb3b76cd509674
-  AppMetricaIdentifiers: 6c0a86d1225735e04fcaf9345e13e814f6a06c64
-  AppMetricaKeychain: cfd1faad04facb21968519b39697eebf4c63c209
-  AppMetricaLibraryAdapter: 006f021558ce581abf0cee4ce37c2d53919568e9
-  AppMetricaLog: e8e4a743daeeba031a0fdceacf182d1e32bf8615
-  AppMetricaLogSwift: fc19c2c821fd30599d7d92f000888403afa8d66f
-  AppMetricaNetwork: 9d0dee02681ed4d6eb76cb3ea377d9d9505e200b
-  AppMetricaPlatform: 65588698743d33a67423aa42dce282c830bcce29
-  AppMetricaProtobuf: d3187343d83725b32758bd01737b45adf682073e
-  AppMetricaProtobufUtils: 9d95d81190305b30169fedffbf7de98e2e7fd4d7
-  AppMetricaScreenshot: f6dfb7ec000d88769b60a3f72584a0e086c0eb0d
-  AppMetricaStorageUtils: cf8f48ef61394dddf95e0e2aa72b25bbefae0783
-  AppMetricaSynchronization: 7fa87dddca6c0077c32039461b3a9d019cb4fdb6
-  AppMetricaWebKit: d25b1be81eff554653e4298551af69b83f23997e
+  appmetrica_plugin: af392bee61db2743d260b56e5e88f86c97cf1b32
+  AppMetricaAdSupport: e192aa54e2fc4c7e108e5ccdcffc01d60d155a54
+  AppMetricaAnalytics: 901fe6c988309b9baf4173b140ecad3e63598bb4
+  AppMetricaCore: 19f1948039ed4b8e20d53f6e34095a0544f9749a
+  AppMetricaCoreExtension: 9bec137b72052730ff7ecdbfd5f4a103c0b2352b
+  AppMetricaCoreUtils: 2c90c375d69797ecd82d35a0370a56af91efce19
+  AppMetricaCrashes: 274f4a57246a1d3abeac94dfbc8d9bc306653028
+  AppMetricaEncodingUtils: 6744fcff4d66c576fa455fb9a86d31fc140d6158
+  AppMetricaFMDB: e965a171089fd1d14dc2d6b6619fee915eafc539
+  AppMetricaHostState: 99bb0a0354e6a40b4d24fd0cafbd01d714fb1113
+  AppMetricaIdentifiers: 0c35cec53b6eeb65bd8246b1535ac66909014bcb
+  AppMetricaIDSync: 649fe0a4375924d2bb558456dee0109f5893b2a8
+  AppMetricaKeychain: 12bc04847e8a9d7f3f7cdd082c20a342b2271f53
+  AppMetricaLibraryAdapter: 1d4259745cea6b83b6604f2708f121c6e841950d
+  AppMetricaLog: 730d87897445e09907b9699553863d32dca7d213
+  AppMetricaLogSwift: dd0e49c037d78484d1ff71d2f07aeef950db2a94
+  AppMetricaNetwork: 5c1a77c61b118966bf5985e80ae6a8290731a195
+  AppMetricaPlatform: 3d9e6f20149881373d5be46daad0bfcf71eaec08
+  AppMetricaProtobuf: 25ea359b4e9c082ca3592dbccc32b58f1a21ceaa
+  AppMetricaProtobufUtils: ef3a64e38db14b73e175c875ee3a9e068a295108
+  AppMetricaScreenshot: 9eb88dc7f364f33fd4483933d7eb8af925fd880e
+  AppMetricaStorageUtils: d98a1fd70347c2acd42e4bd4d3961e0ecd5ee63f
+  AppMetricaSynchronization: 6d64f2d4b468926755f1697e2d0b03a475459fcd
+  AppMetricaWebKit: 0f47d09b6d5678c91e87da87ebe9153cc9ad1d21
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   KSCrash: 8c4464fd5da7de520f2ce4a00fdf63f169a80f18
 
-PODFILE CHECKSUM: 340a083d02e7849d91c544d3b2c5bba72ba17bcc
+PODFILE CHECKSUM: 639ba908eb1544966ab148f09d2603d5accda74d
 
 COCOAPODS: 1.15.2
