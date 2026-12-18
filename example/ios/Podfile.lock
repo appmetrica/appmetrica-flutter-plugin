@@ -1,5 +1,5 @@
 PODS:
-  - appmetrica_plugin (5.0.0):
+  - appmetrica_plugin (5.1.0):
     - AppMetricaAnalytics (< 8.0, >= 6.2.1)
     - AppMetricaLibraryAdapter (< 8.0, >= 6.2.1)
     - Flutter
@@ -144,7 +144,7 @@ EXTERNAL SOURCES:
     :path: Flutter
 
 SPEC CHECKSUMS:
-  appmetrica_plugin: af392bee61db2743d260b56e5e88f86c97cf1b32
+  appmetrica_plugin: 8a875114c66b84d9c8d107892672859d37c32dc6
   AppMetricaAdSupport: e192aa54e2fc4c7e108e5ccdcffc01d60d155a54
   AppMetricaAnalytics: 901fe6c988309b9baf4173b140ecad3e63598bb4
   AppMetricaCore: 19f1948039ed4b8e20d53f6e34095a0544f9749a

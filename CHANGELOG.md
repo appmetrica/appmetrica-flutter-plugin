@@ -3,6 +3,8 @@
 * Versions are sorted by semver (newest to oldest)
 ```
 
+## `5.1.0`
+
 ## `5.0.0`
 
 - Fix Flutter crash message in release builds: use `summary.toDescription()` instead of `summary.toString()`.
